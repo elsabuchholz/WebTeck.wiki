@@ -1,2 +1,4 @@
-test
-test2
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
